@@ -14,3 +14,14 @@ slack 다운로드 경로
 
 이메일로 받은 초대링크로 들어가게 되면 이메일 작성페이지가 나타남.
 초대 받은 본인의 이메일 작성!!
+
+EX)) 바로 화면이 나올경우 지금참여 선택!!
+
+(바로 화면이 나온 화면)
+
+![image](https://user-images.githubusercontent.com/106130768/177064662-d80ece46-8df2-4f03-ad34-f44d5783d3e3.png)
+
+![image](https://user-images.githubusercontent.com/106130768/177064721-2307b290-8bd1-495b-b793-5d60880492d1.png)
+
+
+이름과 password 설정 후 Create Account 클릭
