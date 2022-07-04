@@ -17,11 +17,19 @@ slack 다운로드 경로
 
 EX)) 바로 화면이 나올경우 지금참여 선택!!
 
-(바로 화면이 나온 화면)
 
 ![image](https://user-images.githubusercontent.com/106130768/177064662-d80ece46-8df2-4f03-ad34-f44d5783d3e3.png)
+
+(바로 화면이 나온 화면)
 
 ![image](https://user-images.githubusercontent.com/106130768/177064721-2307b290-8bd1-495b-b793-5d60880492d1.png)
 
 
 이름과 password 설정 후 Create Account 클릭
+
+# #Slack 내에 Github 설치 및 연동
+
+![image](https://user-images.githubusercontent.com/106130768/177064855-0869e369-6925-43d3-84ac-a943cb70383b.png)
+
+
+죄측상단 slack 찾아보기 => 앱 => github검색 => Github 추가
