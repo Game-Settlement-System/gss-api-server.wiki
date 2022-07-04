@@ -9,3 +9,7 @@
 ![규칙 추가](https://user-images.githubusercontent.com/105027508/177072709-43442065-93ad-44aa-8dbe-f13086cedb09.png)
 
 규칙 추가 클릭 후 추가된 보안 그룹 규칙 ID에 사용자 지정 옆의 돋보기 버튼 클릭시 0.0.0.0/0으로 설정 후 규칙 저장
+
+## dbeaver 설치
+https://wylee-developer.tistory.com/39
+
