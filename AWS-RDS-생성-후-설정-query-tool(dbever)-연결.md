@@ -10,6 +10,7 @@
 
 규칙 추가 클릭 후 추가된 보안 그룹 규칙 ID에 사용자 지정 옆의 돋보기 버튼 클릭시 0.0.0.0/0으로 설정 후 규칙 저장
 
-## dbeaver 설치
+## dbeaver 설치 및 postgresql 설정법
 https://wylee-developer.tistory.com/39
 
+서버 접근시 필요 정보는 slack에 공유 하겠습니다.
