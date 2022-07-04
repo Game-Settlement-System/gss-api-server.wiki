@@ -7,3 +7,10 @@ slack 다운로드 경로
 다운받은후 아이콘 실행
 
 ![image](https://user-images.githubusercontent.com/106130768/177064452-f6f559d7-5567-438e-bcb2-40af095f315d.png)
+
+2.slack 초대수락 방법
+
+![image](https://user-images.githubusercontent.com/106130768/177064587-6c3edde7-0070-49b4-b40b-5a533c5dcdd1.png)
+
+이메일로 받은 초대링크로 들어가게 되면 이메일 작성페이지가 나타남.
+초대 받은 본인의 이메일 작성!!
